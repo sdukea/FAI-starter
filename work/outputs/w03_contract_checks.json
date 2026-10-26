@@ -1,0 +1,56 @@
+{
+  "rows_dim_clients": 104,
+  "rows_dim_content": 519606,
+  "rows_fact_daily": 78835655,
+  "rows_fact_query_90d": 2414248,
+  "duplicates_daily (2026-03): date x page": 0,
+  "duplicates_dim_content: page": 0,
+  "duplicates_query_90d: page x query": 0,
+  "daily_first": "2025-01-27",
+  "daily_last_month_end": "2026-06-30",
+  "query_window": "2026-04-02 -> 2026-06-30",
+  "query_window_variants": 1,
+  "gsc_true_rows_without_impressions": 0,
+  "gsc_false_rows_with_impressions": 0,
+  "ga4_flag_values": [
+    "False",
+    "True",
+    "NULL"
+  ],
+  "orphan_pages_2026_03": 0,
+  "dim_pages_never_in_daily_fact": 92314,
+  "missing_by_content_type": {
+    "keyword article": {
+      "search_volume_missing": 0.186,
+      "main_intent_missing": 0.199,
+      "word_count_missing": 0.381
+    },
+    "feedly article": {
+      "search_volume_missing": 1.0,
+      "main_intent_missing": 1.0,
+      "word_count_missing": 0.051
+    },
+    "comparison article": {
+      "search_volume_missing": 0.001,
+      "main_intent_missing": 0.001,
+      "word_count_missing": 0.001
+    }
+  },
+  "share_content_updated_on_or_after_2026_05_01": 0.719,
+  "labelled_rows_per_cutoff": {
+    "2025-05-01": 2093,
+    "2025-06-01": 6136,
+    "2025-07-01": 6280,
+    "2025-08-01": 6730,
+    "2025-09-01": 7448,
+    "2025-10-01": 12025,
+    "2025-11-01": 17334,
+    "2025-12-01": 24769,
+    "2026-01-01": 38635,
+    "2026-02-01": 47441,
+    "2026-03-01": 64546,
+    "2026-04-01": 81030,
+    "2026-05-01": 82484,
+    "2026-06-01": 97821
+  }
+}
